@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Note - Collaborative Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Collaborative Notes App</h1>
+  <p><a href="index.html">Home</a> | <a href="upload.html">Upload</a> | <a href="view.html">View Notes</a></p>
+  <hr>
+
+  <h2>View Note Details</h2>
+  <p><b>Title:</b> Normalization in DBMS</p>
+  <p><b>Subject:</b> DBMS</p>
+  <p><b>Description:</b> Notes explaining 1NF, 2NF, and 3NF with examples.</p>
+  <p><b>Average Rating:</b> 4.5</p>
+
+  <h3>Add Rating</h3>
+  <form id="ratingForm">
+    <label>Rate this note (1 to 5):</label><br>
+    <select name="rating">
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5</option>
+    </select><br><br>
+    <input type="submit" value="Submit Rating">
+  </form>
+
+  <h3>Comments</h3>
+  <p>💬 Great explanation!</p>
+  <form id="commentForm">
+    <label>Add a Comment:</label><br>
+    <textarea rows="3" cols="40"></textarea><br><br>
+    <input type="submit" value="Post Comment">
+  </form>
+
+  <footer><p>© 2025 Collaborative Notes | Built for Students and Teachers</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

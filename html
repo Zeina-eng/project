@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Collaborative Notes App</title>
+  <link rel="stylesheet" href="style.css"> <!-- ✅ Link CSS -->
+</head>
+<body>
+
+  <h1>Collaborative Notes App</h1>
+  <hr>
+
+  <!-- Navigation -->
+  <h2>Navigation</h2>
+  <p>
+    <a href="#home">Home</a> |
+    <a href="#upload">Upload</a> |
+    <a href="#view">View Note</a>
+  </p>
+  <hr>
+
+  <!-- Home Section -->
+  <h2 id="home">Search Notes</h2>
+  <form>
+    <label>Search by Title or Subject:</label><br>
+    <input type="text" name="search"><br><br>
+
+    <label>Select Subject:</label><br>
+    <select name="subject">
+      <option>All Subjects</option>
+      <option>DBMS</option>
+      <option>Networks</option>
+      <option>Mathematics</option>
+      <option>Soft Computing</option>
+    </select><br><br>
+
+    <input type="submit" value="Search">
+  </form>
+
+  <h3>Search Results:</h3>
+  <p><b>1. Normalization in DBMS</b> — Verified</p>
+  <p>Description: Notes on database normalization and normal forms.</p>
+  <p>Average Rating: 4.5</p>
+  <hr>
+
+  <p><b>2. OSI Model Explained</b></p>
+  <p>Description: Explanation of OSI model layers.</p>
+  <p>Average Rating: 4.0</p>
+  <hr>
+
+  <!-- Upload Section -->
+  <h2 id="upload">Upload New Note</h2>
+  <form>
+    <label>Title:</label><br>
+    <input type="text" name="title"><br><br>
+
+    <label>Description:</label><br>
+    <textarea name="description" rows="4" cols="40"></textarea><br><br>
+
+    <label>Subject:</label><br>
+    <input type="text" name="subject"><br><br>
+
+    <label>Select File:</label><br>
+    <input type="file" name="file" accept=".pdf,.docx,.pptx"><br><br>
+
+    <input type="submit" value="Upload">
+  </form>
+
+  <p>Note: Only PDF, DOCX, and PPTX files are allowed.</p>
+  <hr>
+
+  <!-- View Note Section -->
+  <h2 id="view">View Note Details</h2>
+  <p><b>Title:</b> Normalization in DBMS</p>
+  <p><b>Subject:</b> DBMS</p>
+  <p><b>Description:</b> Notes explaining 1NF, 2NF, and 3NF with examples.</p>
+  <p><b>Average Rating:</b> 4.5</p>
+
+  <h3>Add Rating</h3>
+  <form>
+    <label>Rate this note (1 to 5):</label><br>
+    <select name="rating">
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5</option>
+    </select><br><br>
+    <input type="submit" value="Submit Rating">
+  </form>
+
+  <h3>Comments</h3>
+  <p>💬 Great explanation!</p>
+  <p>💬 Helped me understand normalization better.</p>
+
+  <form>
+    <label>Add a Comment:</label><br>
+    <textarea rows="3" cols="40"></textarea><br><br>
+    <input type="submit" value="Post Comment">
+  </form>
+
+  <hr>
+  <footer>
+    <p>© 2025 Collaborative Notes | Built for Students and Teachers</p>
+  </footer>
+
+  <script src="script.js"></script> <!-- ✅ Link JS -->
+</body>
+</html>
